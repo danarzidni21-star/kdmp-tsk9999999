@@ -1,0 +1,6 @@
+{
+  "name": "Koperasi Desa Merah Putih Karangnunggal",
+  "description": "Microsite, Katalog Produk & Pusat Informasi Digital Koperasi Desa Merah Putih Karangnunggal, Tasikmalaya, Jawa Barat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
